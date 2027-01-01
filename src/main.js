@@ -1,6 +1,6 @@
 import './style.css'
 
-const nasUrl = import.meta.env.VITE_DSM_URL || `https://${window.location.hostname}:5001`
+const nasUrl = import.meta.env.VITE_DSM_URL || 'https://nas.hv.io.vn:5001'
 
 const icon = (name) => {
   const paths = {

@@ -11,7 +11,7 @@ npm run dev
 
 ## Configure DiskStation
 
-The DiskStation buttons default to `https://<current-hostname>:5001`. Set `VITE_DSM_URL` at build time to use a different address:
+The DiskStation buttons default to `https://nas.hv.io.vn:5001`. Set `VITE_DSM_URL` at build time to use a different address:
 
 ```sh
 VITE_DSM_URL=https://diskstation.example.com npm run build
@@ -23,6 +23,8 @@ VITE_DSM_URL=https://diskstation.example.com npm run build
 npm run build
 npm run preview
 ```
+
+Pushing to `main` builds the Vite site and deploys `dist/` to the repository's GitHub Pages site using [the Pages workflow](.github/workflows/pages.yml).
 
 ## Release
 
